@@ -23,6 +23,7 @@ jobs:
 
     - name: Generate HTML
       run: |
+        doxygen docs/Doxyfile
         cd docs
         make html
 
