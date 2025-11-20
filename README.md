@@ -1,12 +1,18 @@
 # Хеш-функция Стрибог (ГОСТ 34.11-2012)
 
-[![ГОСТ 34.11-2012](https://img.shields.io/badge/ГОСТ-34.11--2012-blue?style=plastic)](https://meganorm.ru/Data2/1/4293788/4293788459.pdf)
-![C++20](https://img.shields.io/badge/std-C++20-purple?style=plastic)
-![Google Code Style](https://img.shields.io/badge/style-Google-purple?style=plastic)
-[![Benchmark](https://img.shields.io/badge/benchmark-hashing%20race-brightgreen?style=plastic)](doc/benchmarks.md)
-[![GitHub license](https://img.shields.io/github/license/gdaneek/streebog-hash?style=plastic)](https://github.com/gdaneek/streebog-hash/blob/master/LICENSE)
 
-Высокопроизводительная реализация хеш-функции **Стрибог** согласно российским криптографическим стандартам ГОСТ 34.11-2012 (ГОСТ 34.11-2018).
+[![ГОСТ 34.11-2012](https://img.shields.io/badge/%D0%93%D0%9E%D0%A1%D0%A2-34.11--2012-345DFF?style=flat&labelColor=333a41)](https://meganorm.ru/Data2/1/4293788/4293788459.pdf)
+![C++20](https://img.shields.io/badge/Code-C++20-8E54E9?style=flat&labelColor=333a41)
+![Google Code Style](https://img.shields.io/badge/Style-Google-7A3DE1?style=flat&labelColor=333a41)
+[![Benchmark](https://img.shields.io/badge/Benchmark-race-3BBE72?style=flat&labelColor=333a41)](docs/benchmarks.md)
+<br>
+[![Tests](https://github.com/gdaneek/streebog-hash/actions/workflows/ci.yml/badge.svg?)](https://github.com/gdaneek/streebog-hash/actions/workflows/ci.yml)
+[![Deploy Pages](https://github.com/gdaneek/streebog-hash/actions/workflows/pages.yml/badge.svg?)](https://github.com/gdaneek/streebog-hash/actions/workflows/pages.yml)
+[![GitHub license](https://img.shields.io/badge/License-MIT-3CB6C8?style=flat&labelColor=333a41)](https://github.com/gdaneek/streebog-hash/blob/master/LICENSE)
+
+
+
+[**Высокопроизводительная**](docs/benchmarks.md#end) реализация хеш-функции **Стрибог** согласно российским криптографическим стандартам ГОСТ 34.11-2012 (ГОСТ 34.11-2018).
 
 ---
 
@@ -38,17 +44,17 @@ cmake --build .
 
 ## 🧑‍💻 Документация разработчика
 
-Документация находится в папке [`doc/code`](doc/code) или может быть сгенерирована с помощью **Doxygen**:
+Документация находится в папке [`docs/code`](docs/code) или может быть сгенерирована с помощью **Doxygen** или **Sphinx**:
 
 ```bash
-cd doc
+cd docs
 doxygen
 
 ```
 
 ## 📊 Бенчмарки
 
-См. файл [`doc/benchmarks.md`](doc/benchmarks.md) для подробных результатов производительности.
+См. файл [`docs/benchmarks.md`](docs/benchmarks.md) для подробных результатов производительности.
 
 ## 🔧 Продвинутые настройки
 
@@ -62,4 +68,4 @@ doxygen
 
 ## 📄 Лицензия
 
-Проект распространяется под лицензией **GNU GPL**. Подробнее см. в [LICENSE](LICENSE).
+Проект распространяется под лицензией **MIT**. Подробнее см. в [LICENSE](LICENSE).
