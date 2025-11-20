@@ -23,10 +23,10 @@
 🛠️Использование
 ----------------
 
-Use files named ``stbg<mode>`` (where ``<mode>`` = ``256`` or ``512``) to compute the hash:
+Используйте файлы ``stbg<mode>`` (где ``<mode>`` = ``256`` или ``512``) для вычисления хеша:
 
 .. code:: bash
 
    stbg256 file.txt
 
-This command computes the Streebog hash of ``file.txt`` using the 256-bit mode.
+Эта команда вычисляет хеш файла ``file.txt`` используя 256-битный режим.

@@ -6,22 +6,22 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 
-add_executable(stbg streebog.cc example/canonical.cc)
-target_include_directories(stbg PUBLIC include/)
+add_executable(stbg src/streebog.cc examples/canonical.cc)
+target_include_directories(stbg PUBLIC streebog/)
 
 
-add_executable(stbg512 streebog.cc example/canonical.cc)
-target_include_directories(stbg512 PUBLIC include/)
+add_executable(stbg512 src/streebog.cc examples/canonical.cc)
+target_include_directories(stbg512 PUBLIC streebog/)
 target_compile_options(stbg512 PRIVATE)
 
 
-add_executable(stbg256 streebog.cc example/canonical.cc)
-target_include_directories(stbg256 PUBLIC include/)
+add_executable(stbg256 src/streebog.cc examples/canonical.cc)
+target_include_directories(stbg256 PUBLIC streebog/)
 target_compile_options(stbg256 PRIVATE)
 
 
-add_library(streebog STATIC streebog.cc)
-target_include_directories(streebog PUBLIC include/)
+add_library(streebog STATIC src/streebog.cc)
+target_include_directories(streebog PUBLIC streebog/)
 target_compile_options(streebog PRIVATE -DSTREEBOG_ENABLE_WRAPPERS)
 
 
@@ -41,8 +41,8 @@ endforeach()
 
 enable_testing()
 
-add_executable(streebog_test streebog.cc test/streebog_test.cc )
-target_include_directories(streebog_test PUBLIC include/)
+add_executable(streebog_test src/streebog.cc tests/streebog_test.cc )
+target_include_directories(streebog_test PUBLIC streebog/)
 add_test(NAME streebog_tests COMMAND streebog_test)
 target_compile_options(streebog_test PRIVATE)
 
