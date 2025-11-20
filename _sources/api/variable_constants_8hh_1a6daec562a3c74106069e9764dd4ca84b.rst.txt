@@ -1,0 +1,14 @@
+.. _exhale_variable_constants_8hh_1a6daec562a3c74106069e9764dd4ca84b:
+
+Variable IV
+===========
+
+- Defined in :ref:`file_streebog_constants.hh`
+
+
+Variable Documentation
+----------------------
+
+
+.. doxygenvariable:: IV
+   :project: My C++ Project

@@ -1,0 +1,17 @@
+.. _dir_streebog:
+
+
+Directory streebog
+==================
+
+
+*Directory path:* ``streebog``
+
+
+Files
+-----
+
+- :ref:`file_streebog_constants.hh`
+- :ref:`file_streebog_streebog.hh`
+
+

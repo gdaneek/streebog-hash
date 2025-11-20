@@ -1,0 +1,14 @@
+.. _exhale_variable_constants_8hh_1a91c8064b9f3f3aa3e4e686668b3083aa:
+
+Variable pi
+===========
+
+- Defined in :ref:`file_streebog_constants.hh`
+
+
+Variable Documentation
+----------------------
+
+
+.. doxygenvariable:: pi
+   :project: My C++ Project

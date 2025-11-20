@@ -1,0 +1,14 @@
+.. _exhale_variable_constants_8hh_1a84a5f17ed336664ff8a882f6733bbf68:
+
+Variable ITERS
+==============
+
+- Defined in :ref:`file_streebog_constants.hh`
+
+
+Variable Documentation
+----------------------
+
+
+.. doxygenvariable:: ITERS
+   :project: My C++ Project

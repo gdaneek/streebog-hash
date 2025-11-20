@@ -1,0 +1,64 @@
+
+.. _file_streebog_streebog.hh:
+
+File streebog.hh
+================
+
+|exhale_lsh| :ref:`Parent directory <dir_streebog>` (``streebog``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+
+
+GOST 34.11-2018 hash functions 256 and 512 bits. 
+
+
+
+.. contents:: Contents
+   :local:
+   :backlinks: none
+
+Definition (``streebog/streebog.hh``)
+-------------------------------------
+
+
+.. toctree::
+   :maxdepth: 1
+
+   program_listing_file_streebog_streebog.hh.rst
+
+
+
+Detailed Description
+--------------------
+
+https://github.com/gdaneek 
+
+30.05.2025 
+
+2.3.1 
+
+https://github.com/gdaneek/streebog-hash 
+
+
+
+
+
+
+Includes
+--------
+
+
+- ``stdint.h``
+
+
+
+
+
+
+Classes
+-------
+
+
+- :ref:`exhale_class_classStreebog`
+

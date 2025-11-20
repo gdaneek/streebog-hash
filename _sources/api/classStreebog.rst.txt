@@ -1,0 +1,17 @@
+.. _exhale_class_classStreebog:
+
+Class Streebog
+==============
+
+- Defined in :ref:`file_streebog_streebog.hh`
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: Streebog
+   :project: My C++ Project
+   :members:
+   :protected-members:
+   :undoc-members:

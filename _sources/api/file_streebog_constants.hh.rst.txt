@@ -1,0 +1,72 @@
+
+.. _file_streebog_constants.hh:
+
+File constants.hh
+=================
+
+|exhale_lsh| :ref:`Parent directory <dir_streebog>` (``streebog``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+
+
+Constants for GOST 34.11-2018 hash functions 256 and 512 bits. 
+
+
+
+.. contents:: Contents
+   :local:
+   :backlinks: none
+
+Definition (``streebog/constants.hh``)
+--------------------------------------
+
+
+.. toctree::
+   :maxdepth: 1
+
+   program_listing_file_streebog_constants.hh.rst
+
+
+
+Detailed Description
+--------------------
+
+https://github.com/gdaneek 
+
+30.05.2025 
+
+2.3.1 
+
+https://github.com/gdaneek/streebog-hash 
+
+
+
+
+
+
+Includes
+--------
+
+
+- ``stdint.h``
+
+
+
+
+
+
+Variables
+---------
+
+
+- :ref:`exhale_variable_constants_8hh_1ae91b9be5e59f3f84331b80a5cd483a38`
+
+- :ref:`exhale_variable_constants_8hh_1a84a5f17ed336664ff8a882f6733bbf68`
+
+- :ref:`exhale_variable_constants_8hh_1a6daec562a3c74106069e9764dd4ca84b`
+
+- :ref:`exhale_variable_constants_8hh_1a9b827c126676fde7d023bad931cea81b`
+
+- :ref:`exhale_variable_constants_8hh_1a91c8064b9f3f3aa3e4e686668b3083aa`
+

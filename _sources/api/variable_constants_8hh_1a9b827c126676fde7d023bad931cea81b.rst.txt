@@ -1,0 +1,14 @@
+.. _exhale_variable_constants_8hh_1a9b827c126676fde7d023bad931cea81b:
+
+Variable m_A
+============
+
+- Defined in :ref:`file_streebog_constants.hh`
+
+
+Variable Documentation
+----------------------
+
+
+.. doxygenvariable:: m_A
+   :project: My C++ Project
