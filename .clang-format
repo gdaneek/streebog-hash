@@ -1,6 +1,7 @@
 Language: Cpp
 BasedOnStyle: Google
 NamespaceIndentation: All # enable namespace offsets
+IndentWidth: 4
 ColumnLimit: 120          # x1.5 default value
 
 
